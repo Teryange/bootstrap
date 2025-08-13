@@ -1,0 +1,18 @@
+body::before{
+    display: block;
+    content: ;
+    height: 750px;
+}
+#boxes.card{
+    min-height: 200px;
+}
+
+#instructors img{
+    width: 100px;
+     background-color: none;
+}
+@media(min-width: 768px){
+    .news input{
+        width: 50%;
+    }
+}
